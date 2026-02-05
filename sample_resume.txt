@@ -1,0 +1,11 @@
+Software Engineer with 3+ years of experience building and maintaining backend systems and APIs.
+Focused on designing scalable architecture and contributing to long-term product improvements.
+
+Designed and launched REST APIs supporting new product features and greenfield initiatives.
+Worked cross-functionally with product managers, designers, and QA to align requirements and deliver solutions.
+
+Took ownership of backend services in a fast-paced environment, shipping features under tight deadlines.
+Participated in on-call rotations and incident response, triaging production issues and ensuring system stability.
+
+Improved system reliability through monitoring, logging, and performance tuning.
+Maintained documentation and contributed to refactoring efforts to improve code quality and maintainability.

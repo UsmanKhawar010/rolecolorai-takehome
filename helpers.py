@@ -1,5 +1,11 @@
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+from groq import Groq
+
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 from openai import OpenAI
-GROQ_API_KEY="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"
 client = OpenAI(api_key=GROQ_API_KEY,base_url="https://api.groq.com/openai/v1")
 
 def get_dominant_role(role_scores: dict) -> str:
